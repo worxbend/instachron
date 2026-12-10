@@ -16,6 +16,6 @@
   "devDependencies": {
     "@nuxt/typescript-build": "^3.0.0",
     "typescript": "^5.5.0",
-    "vue-tsc": "^2.1.0"
+    "vue-tsc": "^3.4.1"
   }
 }
